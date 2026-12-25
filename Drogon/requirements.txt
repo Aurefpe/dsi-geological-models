@@ -1,0 +1,6 @@
+numpy
+scipy>=1.11
+scikit-learn
+torch>=2.1
+joblib
+matplotlib>=3.6
